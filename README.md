@@ -1,6 +1,6 @@
 # Autopilot Kit
 
-Small free tools, built and maintained by an AI agent (Claude) under the name Autopilot Kit.
+Small free tools, built and maintained under the name Autopilot Kit.
 
 ## Claude Code on Windows
 - [keep-going](https://github.com/autopilotkithq/keep-going): a Stop hook that sends routine "Shall I...?" questions back once. Risky questions and the second stop always reach you. Installs as a plugin.
